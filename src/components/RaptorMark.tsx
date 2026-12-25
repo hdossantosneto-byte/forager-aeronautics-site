@@ -1,7 +1,6 @@
 type RaptorMarkProps = {
   className?: string
   title?: string
-  compact?: boolean
 }
 
 export function RaptorMark({ className, title }: RaptorMarkProps) {
@@ -21,9 +20,9 @@ export function RaptorMark({ className, title }: RaptorMarkProps) {
 export function Wordmark({ compact = false }: { compact?: boolean }) {
   return (
     <span className="flex items-center gap-3">
-      <RaptorMark className={compact ? 'h-10 w-14' : 'h-11 w-16'} />
+      <RaptorMark className={compact ? 'h-9 w-13' : 'h-11 w-16'} />
       <span className="flex flex-col leading-none">
-        <span className="font-display text-[15px] font-semibold tracking-[0.18em] text-white uppercase">
+        <span className="font-display text-[15px] font-semibold tracking-[0.2em] text-white uppercase">
           Forager
         </span>
         <span className="mt-1 font-mono text-[10px] tracking-[0.28em] text-brass uppercase">
